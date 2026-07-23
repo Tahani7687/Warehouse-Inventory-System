@@ -1,0 +1,26 @@
+Order Number: ٦٧٥٠
+Order ID: RO-01
+Order Date: 01/05/2026
+Item Count: ٢٠
+Total Cost: ٥٠٠٠٫٠٠
+Supplier:
+Supplier ID: S-101
+Supplier Ref: TE01
+Name: Tech Zone
+Phone: 0551234567
+City: Riyadh
+
+---------------------------------------------
+Order Number: ٦٦٨١
+Order ID: RO-02
+Order Date: 02/05/2026
+Item Count: ١٥
+Total Cost: ١٢٠٠٫٠٠
+Supplier:
+Supplier ID: S-102
+Supplier Ref: FR02
+Name: Fresh Sea
+Phone: 0557654321
+City: Jeddah
+
+---------------------------------------------
